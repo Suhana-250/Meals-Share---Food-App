@@ -1,0 +1,13 @@
+{
+      "hero_heading" :"Une <1>{{channel}}</1> de niveau supérieur pour le niveau supérieur",
+      "description1": {
+      "line1" : "Comment ça fonctionne",
+      "line2" : "NextLevel Food est une plateforme pour les amateurs de cuisine afin de partager leurs recettes préférées avec le monde. C'est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine.",
+      "line3" : "NextLevel Food est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine."
+    },
+    "description2" : {
+      "line4" : "Pourquoi NextLevel Food ?",
+      "line5" : "NextLevel Food est une plateforme pour les amateurs de cuisine afin de partager leurs recettes préférées avec le monde. C'est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine.",
+      "line6" : "NextLevel Food est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine."
+    }
+    }
