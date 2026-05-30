@@ -9,5 +9,26 @@
     "line4": "Why NextLevel Food?",
     "line5": "NextLevel Food is a platform for foodies to share their favorite recipes with the world. It's a place to discover new dishes, and to connect with other food lovers.",
     "line6": "NextLevel Food is a place to discover new dishes, and to connect with other food lovers."
+  },
+  "meals": {
+    "label": "Meals",
+    "title": "Explore community meals",
+    "subtitle": "Discover featured dishes from our global food community and share your own recipe story.",
+    "shareButton": "Share your meal",
+    "card1": {
+      "title": "Comfort Burrito",
+      "desc": "A warm burrito packed with roasted vegetables, beans, and zesty salsa.",
+      "tag": "Popular"
+    },
+    "card2": {
+      "title": "Sunrise Pancakes",
+      "desc": "Fluffy pancakes topped with fresh berries and a drizzle of maple syrup.",
+      "tag": "New"
+    },
+    "card3": {
+      "title": "Garden Grain Bowl",
+      "desc": "A colorful bowl of grains, greens, roasted veggies, and creamy dressing.",
+      "tag": "Healthy"
+    }
   }
 }

@@ -1,0 +1,59 @@
+{
+  "hero_heading": "<1>{{channel}}</1> for next level",
+  "description1": {
+    "line1": "How it works",
+    "line2": "NextLevel Food is a platform for foodies to share their favorite recipes with the world. It's a place to discover new dishes, and to connect with other food lovers.",
+    "line3": "NextLevel Food is a place to discover new dishes, and to connect with other food lovers."
+  },
+  "description2": {
+    "line4": "Why NextLevel Food?",
+    "line5": "NextLevel Food is a platform for foodies to share their favorite recipes with the world. It's a place to discover new dishes, and to connect with other food lovers.",
+    "line6": "NextLevel Food is a place to discover new dishes, and to connect with other food lovers."
+  },
+  "meals": {
+    "label": "Meals",
+    "title": "Explore community meals",
+    "subtitle": "Discover featured dishes from our global food community and share your own recipe story.",
+    "shareButton": "Share your meal",
+    "card1": {
+      "title": "Comfort Burrito",
+      "desc": "A warm burrito packed with roasted vegetables, beans, and zesty salsa.",
+      "tag": "Popular"
+    },
+    "card2": {
+      "title": "Sunrise Pancakes",
+      "desc": "Fluffy pancakes topped with fresh berries and a drizzle of maple syrup.",
+      "tag": "New"
+    },
+    "card3": {
+      "title": "Garden Grain Bowl",
+      "desc": "A colorful bowl of grains, greens, roasted veggies, and creamy dressing.",
+      "tag": "Healthy"
+    }
+  }
+  ,
+  "home": {
+    "hero": {
+      "subtitle": "Taste and share food from every corner of the world."
+    },
+    "cta": {
+      "community": "Join the community",
+      "meals": "Explore meals"
+    },
+    "featured": {
+      "title": "Featured meals",
+      "subtitle": "Handpicked dishes from our community—fresh, tasty, and ready to inspire your next meal.",
+      "card1": { "title": "Smoky BBQ Ribs", "desc": "Slow-cooked ribs glazed with a sweet and smoky sauce." },
+      "card2": { "title": "Lemon Herb Salmon", "desc": "Pan-seared salmon with bright lemon and fresh herbs." },
+      "card3": { "title": "Spicy Chickpea Stew", "desc": "Hearty stew with chickpeas, tomatoes, and warming spices." },
+      "card4": { "title": "Mango Coconut Rice", "desc": "Sweet mango paired with fragrant coconut rice—tropical and satisfying." }
+    },
+    "highlights": {
+      "title": "Why cook with us?",
+      "subtitle": "Bringing community cooking, global tastes, and recipe sharing together in one place.",
+      "card1": { "title": "Share your favorites", "desc": "Post your own recipe stories and inspire food lovers everywhere." },
+      "card2": { "title": "Discover new dishes", "desc": "Explore trending meals, global flavors, and fresh ideas daily." },
+      "card3": { "title": "Connect with foodies", "desc": "Meet fellow home chefs and swap tips, stories, and tasty inspiration." }
+    }
+  }
+}

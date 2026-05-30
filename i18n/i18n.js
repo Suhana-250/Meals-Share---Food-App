@@ -1,12 +1,28 @@
 "use client";
 import i18n from 'i18next';
-import LanguageDetector from 'i18next-browser-languagedetector';
 import { initReactI18next } from 'react-i18next';
-import Backend from "i18next-http-backend";
+import enTranslation from '../locales/en/translation.json';
+import frTranslation from '../locales/fr/translation.json';
+import hiTranslation from '../locales/hi/translation.json';
+import arTranslation from '../locales/ar/translation.json';
 
-i18n
-.use(LanguageDetector).use(initReactI18next).use(Backend).init({
-  debug:true,
-  lng:"en",
-  fallbackLng: 'en',
-})
+const resources = {
+  en: { translation: enTranslation },
+  fr: { translation: frTranslation },
+  hi: { translation: hiTranslation },
+  ar: { translation: arTranslation },
+};
+
+if (!i18n.isInitialized) {
+  i18n.use(initReactI18next).init({
+    resources,
+    lng: 'en',
+    fallbackLng: 'en',
+    interpolation: {
+      escapeValue: false,
+    },
+    initImmediate: false,
+  });
+}
+
+export default i18n;

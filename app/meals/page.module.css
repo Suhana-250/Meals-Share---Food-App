@@ -4,33 +4,97 @@
   width: 90%;
   max-width: 75rem;
   color: #ddd6cb;
-  font-size: 1.5rem;
+  font-size: 1.1rem;
 }
 
 .header h1 {
   font-family: 'Montserrat', sans-serif;
+  margin: 0.5rem 0 1rem 0;
+  font-size: clamp(2.3rem, 3.5vw, 4rem);
+  line-height: 1.05;
 }
 
-.highlight {
-  background: linear-gradient(90deg, #f9572a, #ff8a05);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.hero {
+  max-width: 52rem;
+}
+
+.label {
+  color: #ffb347;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
 }
 
 .header p {
   margin: 0;
+  max-width: 44rem;
+  line-height: 1.8;
+  color: #e7e2db;
 }
 
 .cta a {
   display: inline-block;
-  margin-top: 1rem;
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 0.75rem;
   background: linear-gradient(90deg, #f9572a, #ff9b05);
   color: #ffffff;
-  font-weight: bold;
+  font-weight: 700;
   text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta a:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 30px rgba(249, 87, 42, 0.24);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1.6rem;
+  border-radius: 1.1rem;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(249, 87, 42, 0.16);
+  color: #ff9b05;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.card p {
+  margin: 0;
+  line-height: 1.75;
+  color: #d5cdc2;
 }
 
 .loading {

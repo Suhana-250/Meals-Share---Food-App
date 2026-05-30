@@ -1,5 +1,6 @@
 'use client';
 
+import "../i18n/i18n";
 import { useState,useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import classes from "./language_selector.module.css";

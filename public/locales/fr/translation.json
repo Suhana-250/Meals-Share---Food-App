@@ -9,5 +9,26 @@
       "line4" : "Pourquoi NextLevel Food ?",
       "line5" : "NextLevel Food est une plateforme pour les amateurs de cuisine afin de partager leurs recettes préférées avec le monde. C'est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine.",
       "line6" : "NextLevel Food est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine."
+    },
+    "meals": {
+      "label": "Repas",
+      "title": "Découvrez les repas de la communauté",
+      "subtitle": "Découvrez des plats sélectionnés par notre communauté mondiale et partagez votre propre recette.",
+      "shareButton": "Partagez votre repas",
+      "card1": {
+        "title": "Burrito réconfortant",
+        "desc": "Un burrito chaud garni de légumes rôtis, de haricots et d'une salsa relevée.",
+        "tag": "Populaire"
+      },
+      "card2": {
+        "title": "Pancakes du matin",
+        "desc": "Pancakes moelleux garnis de fruits rouges et d'un filet de sirop d'érable.",
+        "tag": "Nouveau"
+      },
+      "card3": {
+        "title": "Bol de céréales du jardin",
+        "desc": "Un bol coloré de céréales, légumes verts, légumes rôtis et vinaigrette crémeuse.",
+        "tag": "Sain"
+      }
     }
     }

@@ -1,0 +1,59 @@
+{
+  "hero_heading": "Une <1>{{channel}}</1> de niveau supérieur pour le niveau supérieur",
+  "description1": {
+    "line1": "Comment ça fonctionne",
+    "line2": "NextLevel Food est une plateforme pour les amateurs de cuisine afin de partager leurs recettes préférées avec le monde. C'est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine.",
+    "line3": "NextLevel Food est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine."
+  },
+  "description2": {
+    "line4": "Pourquoi NextLevel Food ?",
+    "line5": "NextLevel Food est une plateforme pour les amateurs de cuisine afin de partager leurs recettes préférées avec le monde. C'est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine.",
+    "line6": "NextLevel Food est un endroit pour découvrir de nouveaux plats et se connecter avec d'autres passionnés de cuisine."
+  },
+  "meals": {
+    "label": "Repas",
+    "title": "Découvrez les repas de la communauté",
+    "subtitle": "Découvrez des plats sélectionnés par notre communauté mondiale et partagez votre propre recette.",
+    "shareButton": "Partagez votre repas",
+    "card1": {
+      "title": "Burrito réconfortant",
+      "desc": "Un burrito chaud garni de légumes rôtis, de haricots et d'une salsa relevée.",
+      "tag": "Populaire"
+    },
+    "card2": {
+      "title": "Pancakes du matin",
+      "desc": "Pancakes moelleux garnis de fruits rouges et d'un filet de sirop d'érable.",
+      "tag": "Nouveau"
+    },
+    "card3": {
+      "title": "Bol de céréales du jardin",
+      "desc": "Un bol coloré de céréales, légumes verts, légumes rôtis et vinaigrette crémeuse.",
+      "tag": "Sain"
+    }
+  }
+  ,
+  "home": {
+    "hero": {
+      "subtitle": "Goûtez et partagez des plats de chaque coin du monde."
+    },
+    "cta": {
+      "community": "Rejoignez la communauté",
+      "meals": "Découvrez les plats"
+    },
+    "featured": {
+      "title": "Plats en vedette",
+      "subtitle": "Plats sélectionnés par notre communauté — frais, savoureux et prêts à inspirer votre prochain repas.",
+      "card1": { "title": "Côtes BBQ fumées", "desc": "Côtes cuites lentement nappées d'une sauce douce et fumée." },
+      "card2": { "title": "Saumon citron-herbes", "desc": "Saumon poêlé avec du citron vif et des herbes fraîches." },
+      "card3": { "title": "Ragoût d'pois chiches épicé", "desc": "Ragoût copieux de pois chiches, tomates et épices réchauffantes." },
+      "card4": { "title": "Riz à la mangue et noix de coco", "desc": "Mangue sucrée associée au riz parfumé à la noix de coco — tropical et satisfaisant." }
+    },
+    "highlights": {
+      "title": "Pourquoi cuisiner avec nous ?",
+      "subtitle": "Réunir cuisine communautaire, saveurs du monde et partage de recettes en un seul endroit.",
+      "card1": { "title": "Partagez vos favoris", "desc": "Publiez vos histoires de recettes et inspirez les amateurs de cuisine partout." },
+      "card2": { "title": "Découvrez de nouveaux plats", "desc": "Explorez les plats tendance, les saveurs mondiales et des idées fraîches au quotidien." },
+      "card3": { "title": "Connectez-vous avec des foodies", "desc": "Rencontrez d'autres chefs à domicile et échangez des astuces, des histoires et des inspirations savoureuses." }
+    }
+  }
+}
